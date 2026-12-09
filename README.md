@@ -23,7 +23,7 @@
 
 ## 👨‍💻 About Me
 
-IT professional with **5+ years of experience** across software development, technology education, interface design, system integration, and performance optimization.
+Full Stack Developer and IT professional with **5+ years of experience** creating responsive digital products and supporting technology education. My background includes front-end development, interface design, system integration, and performance optimization, with a focus on collaboration and code quality.
 
 - 🚀 Building responsive and accessible applications with modern JavaScript technologies.
 - 🎨 Collaborating with designers and back-end teams to deliver polished digital products.
@@ -34,7 +34,7 @@ IT professional with **5+ years of experience** across software development, tec
 ---
 
 <div align="center">
-  <img src="https://i.ibb.co/zh936Zcb/Brazilian-Developer-Workstation-Glow.png" alt="Brazilian Developer Workstation Glow" width="100%" />
+  <img src="https://i.ibb.co/zh936Zcb/Brazilian-Developer-Workstation-Glow.png" alt="Brazilian Developer Workstation Glow" width="80%" />
 </div>
 
 ---
@@ -67,13 +67,32 @@ IT professional with **5+ years of experience** across software development, tec
 
 ---
 
-## 🔝 Most Used Technologies
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/danilobrayann/TurboDown">TurboDown</a></h3>
+      <p>An Electron desktop media workspace with a built-in player, browser, playlist support, and customizable themes.</p>
+      <p><strong>Stack:</strong> Electron · TypeScript</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/danilobrayann/redspotfy">RedSpotfy</a></h3>
+      <p>A native YouTube Music desktop client with synchronized lyrics, playlists, themes, and audio playback.</p>
+      <p><strong>Stack:</strong> Rust · egui · rodio</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔝 Most Used Languages
 
 <div align="center">
   <img
     width="60%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilobrayann&layout=compact&langs_count=10&hide_border=true&title_color=80F7D4&text_color=C9D1D9&bg_color=0D1117"
-    alt="Danilo's most used technologies"
+    alt="Danilo's most used programming languages"
   />
 </div>
 
@@ -96,15 +115,6 @@ IT professional with **5+ years of experience** across software development, tec
     alt="GitHub contribution streak"
   />
 </div>
-
----
-
-## 🎯 Currently
-
-- Improving full stack application architecture.
-- Building scalable interfaces with React, Next.js, and Angular.
-- Deepening my knowledge of Node.js, Docker, and PostgreSQL.
-- Exploring better practices for accessibility, testing, and performance.
 
 ---
 
