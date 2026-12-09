@@ -1,67 +1,119 @@
-<!-- <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=80F7D4&height=120&section=header"/> -->
-## Contact me
+<img width="100%" height="10" src="./assets/rgb-border.gif" alt="Animated RGB gradient"/>
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilosantosdeveloper/)
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://azure-fade-portfolio.vercel.app/)
-<img src="https://i.ibb.co/Htz1fjC/lineBar.png" width="100%" height="8px"/>
-<br/>
-<div align='center'>
-<p>🖥️ IT professional with over 5 years of experience across multiple areas, including front-end development, technology education, interface design, system integration, and performance optimization. Strong background in technologies such as React, Next.js, TypeScript, JavaScript, Node.js, HTML, CSS, and SCSS. Skilled in building responsive, interactive, and visually appealing solutions while collaborating closely with designers and back-end teams. In addition to development, experienced in planning and teaching IT courses with a focus on hands-on learning and performance evaluation. Committed to innovation, code quality, and continuous process improvement.</p>
-<img  width="200"  src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif" />
-<img src="https://i.ibb.co/Htz1fjC/lineBar.png" width="100%" height="8px"/>
-<div align="center">  
-  
-
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=danilobrayann&show_icons=true&count_private=true&title_color=80F7D4&icon_color=9d00ff&text_color=c9d1d9&bg_color=0d1117&border_color=fff0" /> 
-  
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilobrayann&layout=compact&title_color=80F7D4&text_color=fff&bg_color=0d1117&border_color=fff0" />
-  
+<div align="center">
+  <img src="https://i.ibb.co/hRSm7mJR/Brazilian-Developer-Neon-Workspace.png" alt="Brazilian Developer Neon Workspace" width="100%" />
 </div>
 
+<h1 align="center">Hi, I'm Danilo Santos 👋</h1>
+
+<p align="center">
+  <strong>Full Stack Developer</strong> · React · Next.js · Angular · TypeScript · Node.js
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/danilosantosdeveloper/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://azure-fade-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+IT professional with **5+ years of experience** across software development, technology education, interface design, system integration, and performance optimization.
+
+- 🚀 Building responsive and accessible applications with modern JavaScript technologies.
+- 🎨 Collaborating with designers and back-end teams to deliver polished digital products.
+- 📚 Experience planning and teaching IT courses with a practical, hands-on approach.
+- 🤝 Committed to code quality, continuous learning, teamwork, and innovation.
+- 💬 Always open to conversations about technology, games, sports, or career opportunities.
+
+---
+
+<div align="center">
+  <img src="https://i.ibb.co/zh936Zcb/Brazilian-Developer-Workstation-Glow.png" alt="Brazilian Developer Workstation Glow" width="100%" />
 </div>
 
-<img src="https://i.ibb.co/Htz1fjC/lineBar.png" width="100%" height="8px"/>
+---
 
-<div><br />
+## 🛠️ Tech Stack
 
-## My Stack
-<h3>💻Front-end:</h3>
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,html,css,js,tailwind,vite,figma,vscode,git,github,androidstudio,&theme=dark" />
-<h3>⚙️Backend and database: </h3>
-<img src="https://skillicons.dev/icons?i=postgres,nodejs,jest,docker,&theme=dark" />
-<h3>🧑‍💻Operational system </h3>
-<img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" />
+### Front-end
 
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,angular,tailwind,html,css,scss,vite&theme=dark" alt="Front-end technologies"/>
+</div>
 
+### Back-end & Databases
 
-## About me
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,supabase,jest,docker&theme=dark" alt="Back-end technologies"/>
+</div>
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed%20Light%20Skin%20Tone.png" alt="Hand with Fingers Splayed Light Skin Tone" width="25" height="25" /> Hello! My name is Danilo and I am a  Developer Full Stack. <br />
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" alt="Brain" width="25" height="25" /> My goal is to build a very big career and I can run my own business, God willing.<br />
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Man Technologist Light Skin Tone" width="25" height="25" /> My main stack is Typescript, React, Next JS,Angular Tailwind CSS, Styled-components,HTML, CSS, Javascript, Docker, Node.<br />
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Boy%20Light%20Skin%20Tone.png" alt="Boy Light Skin Tone" width="25" height="25" /> I always try to be a polite and respectful person, and I love interacting with new people and sharing my story.<br />
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Left%20Speech%20Bubble.png" alt="Left Speech Bubble" width="25" height="25" /> Want to talk about technology, games or sports? Send a message!
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Orange%20Heart.png" alt="Orange Heart" width="25" height="25" /> Check out my [portfolio](https://azure-fade-portfolio.vercel.app/)!
+### Desktop & Systems
 
-<br />
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=electron,rust&theme=dark" alt="Desktop and systems technologies"/>
+</div>
 
-<img src="https://i.ibb.co/Htz1fjC/lineBar.png" width="100%" height="8px"/>
+### Tools & Platforms
 
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,windows&theme=dark" alt="Tools and platforms"/>
+</div>
 
+---
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:3008000,1:5bfFF&height=120&section=footer"/>
+## 🔝 Most Used Technologies
 
+<div align="center">
+  <img
+    width="60%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilobrayann&layout=compact&langs_count=10&hide_border=true&title_color=80F7D4&text_color=C9D1D9&bg_color=0D1117"
+    alt="Danilo's most used technologies"
+  />
+</div>
 
+---
 
+## 📊 GitHub Analytics
 
+<div align="center">
+  <img
+    width="49%"
+    height="195px"
+    src="https://github-readme-stats.vercel.app/api?username=danilobrayann&show_icons=true&count_private=true&hide_border=true&title_color=80F7D4&icon_color=9D00FF&text_color=C9D1D9&bg_color=0D1117"
+    alt="Danilo's GitHub stats"
+  />
+</div>
 
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=danilobrayann&hide_border=true&background=0D1117&ring=80F7D4&fire=9D00FF&currStreakLabel=80F7D4&sideLabels=C9D1D9&dates=C9D1D9"
+    alt="GitHub contribution streak"
+  />
+</div>
 
+---
 
+## 🎯 Currently
 
+- Improving full stack application architecture.
+- Building scalable interfaces with React, Next.js, and Angular.
+- Deepening my knowledge of Node.js, Docker, and PostgreSQL.
+- Exploring better practices for accessibility, testing, and performance.
 
+---
 
+<div align="center">
+  <p>Let's build something useful and remarkable.</p>
 
+  <a href="https://azure-fade-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Check_my_Portfolio-80F7D4?style=for-the-badge&logoColor=000000" alt="Portfolio"/>
+  </a>
+</div>
 
-
-
-
+<img width="100%" height="10" src="./assets/rgb-border.gif" alt="Animated RGB gradient"/>
